@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION=3.0
+FN:Zakaria Hamoumi
+EMAIL;TYPE=work:hamoumi.zakaria@gmail.com
+TEL:+212600000000
+END:VCARD
+
+BEGIN:VCARD
+VERSION=3.0
+FN:acharifi med
+EMAIL;TYPE=personal:acharifi.med@gmail.com
+TEL:+212611111111
+END:VCARD
